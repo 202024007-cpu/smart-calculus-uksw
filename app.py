@@ -582,8 +582,8 @@ elif menu == "15. About Developer":
     <div class="card-box">
         <h3>Pengembang Aplikasi: SMART CALCULUS WITH PYTHON</h3>
         <ul>
-            <li><strong>Nama Mahasiswa:</strong> [Isi Nama Lengkap Anda]</li>
-            <li><strong>NIM:</strong> [Isi NIM Anda]</li>
+            <li><strong>Nama Mahasiswa:</strong> [Ela Lisning Saraswati]</li>
+            <li><strong>NIM:</strong> [202024007]</li>
             <li><strong>Program Studi:</strong> S1 Pendidikan Matematika</li>
             <li><strong>Fakultas:</strong> Fakultas Keguruan dan Ilmu Pendidikan (FKIP)</li>
             <li><strong>Institusi:</strong> Universitas Kristen Satya Wacana (UKSW), Salatiga</li>
